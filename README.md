@@ -12,7 +12,7 @@
 
 ### About
 
-MSc candidate in Cybersecurity at City University of Hong Kong, with a B.Eng. in Computer Science and Technology.
+B.Eng. in Computer Science and Technology; currently studying Cybersecurity at City University of Hong Kong.
 
 Working with **C/C++**, **Python**, and **HarmonyOS** development, with technical interests in network security, AI security, system diagnostics (DFX), and practical open-source tooling.
 
@@ -57,13 +57,6 @@ Working with **C/C++**, **Python**, and **HarmonyOS** development, with technica
 - **[CityU Course Materials](https://github.com/Famalhaut04/CityU-Course-Materials)** ([Site](https://famalhaut04.github.io/CityU-Course-Materials/)): Multi-repository index spanning 5 graduate CS courses (198 SHA256-deduplicated items), strictly excluding personal submissions and credentials.
 
 </details>
-
----
-
-### Education
-
-- **MSc in Cybersecurity** — City University of Hong Kong *(Current)*
-- **B.Eng. in Computer Science and Technology**
 
 ---
 
